@@ -80,18 +80,18 @@ Description: FlickOS branding: logo, boot splash, boot menu, OS name and login b
 
 Package: flickos-classroom-teacher
 Source: flickos-classroom-view
-Version: 1.1
+Version: 1.2
 Architecture: all
 Maintainer: Jon <dvbondoy@gmail.com>
 Installed-Size: 12
-Depends: flickos-classroom-view (= 1.1), gir1.2-gtk-vnc-2.0
+Depends: flickos-classroom-view (= 1.2), gir1.2-gtk-vnc-2.0
 Priority: optional
 Section: education
-Filename: pool/main/f/flickos-classroom-view/flickos-classroom-teacher_1.1_all.deb
-Size: 4132
-SHA256: 6aa16d2ef1f6fe32d55d147a2dec93f8dcd651d8688339a39c709a0832d4244a
-SHA1: 83b6468abacff8e6ef722676a873f3c53dd8fd12
-MD5sum: e355f357f84dbc6d3a01acdda1e457f4
+Filename: pool/main/f/flickos-classroom-view/flickos-classroom-teacher_1.2_all.deb
+Size: 4300
+SHA256: 52415ceb0cba330a1f3731fe5b501c101fbe28c559abb7bb4e3ff0ceacc459aa
+SHA1: c64ee9aa654f2929e59a8a424e80e26fcedc7bad
+MD5sum: de0ea7b7229d9446f89a716146926467
 Description: see and guide a classroom of FlickOS computers
  The teacher's window of FlickOS Classroom: every paired student's screen
  in a grid; lock the screens with a message, show a message, open a web
@@ -103,18 +103,18 @@ Description: see and guide a classroom of FlickOS computers
  only.
 
 Package: flickos-classroom-view
-Version: 1.1
+Version: 1.2
 Architecture: all
 Maintainer: Jon <dvbondoy@gmail.com>
-Installed-Size: 184
+Installed-Size: 185
 Depends: python3, python3-gi, gir1.2-gtk-3.0, python3-pil, grim, openssl, libnotify-bin, xdg-utils, flickos-lock (>= 1.4~test1), flickos-layouts (>= 1.88~test1), flickos-control (>= 1.78~test1), systemd, wayvnc, libneatvnc0 (>= 0.9.1+dfsg+flickos1), gir1.2-gtklayershell-0.1
 Priority: optional
 Section: education
-Filename: pool/main/f/flickos-classroom-view/flickos-classroom-view_1.1_all.deb
-Size: 44780
-SHA256: 8a8d082d6863674b890147d99bc7a082618e30f2b507e9ae79cda333685b1cf5
-SHA1: 32c35c89f2936374acd2086c3723373b149596fc
-MD5sum: 0511f5d764423787a7856dde518cec37
+Filename: pool/main/f/flickos-classroom-view/flickos-classroom-view_1.2_all.deb
+Size: 45092
+SHA256: 5334f23e7b8d8d6ae0ff58e070f4a2708f65179b93eeba54cece78fe5a887c67
+SHA1: 1cb5b2cb3181a2c782c9cd3bddfdafeff38537a8
+MD5sum: 52857deff7c165ce2b27fffcce974cbe
 Description: share a FlickOS computer's screen with a teacher
  A student's half of FlickOS Classroom: a paired teacher's computer sees
  this screen, and can lock it with a message, show a message, open a web
@@ -128,7 +128,7 @@ Description: share a FlickOS computer's screen with a teacher
  flickos-classroom-teacher. FlickOS computers only.
 
 Package: flickos-control
-Version: 1.88
+Version: 1.89
 Architecture: all
 Maintainer: Jon <dvbondoy@gmail.com>
 Installed-Size: 794
@@ -137,11 +137,11 @@ Recommends: wl-clipboard, pciutils
 Breaks: flickos-greeter (<< 2.4~), flickos-phone (<< 1.16), flickos-recovery (<< 1.8~)
 Priority: optional
 Section: x11
-Filename: pool/main/f/flickos-control/flickos-control_1.88_all.deb
-Size: 174176
-SHA256: 5079b90294794d628c873060b33c766735f2bb2673e79bb345d3a830df436de0
-SHA1: 6481ee8e13970e4a4c4c1badeb8d14623577d932
-MD5sum: aa7b56ba9cdd146cc6cd307db66db4e4
+Filename: pool/main/f/flickos-control/flickos-control_1.89_all.deb
+Size: 174264
+SHA256: c8735c99817764c294c9398eaa7019a95cb3a7481cc7087fde63cd96de8e43eb
+SHA1: e9dd07feb80477c28c25cc1d78db6c8f9d999ba4
+MD5sum: 87c3a1b47c19f4347e8a489d2ac55999
 Description: Settings window of the FlickOS desktop
  One window for the settings of the FlickOS labwc desktop: desktop layout,
  style and desktop clicks, mouse and touchpad, keyboard layout and typing,
@@ -675,20 +675,20 @@ Description: install and set up the FlickOS developer and security kits
  the administrator's password and keeps them in History.
 
 Package: flickos-layouts
-Version: 1.92
+Version: 1.93
 Architecture: all
 Maintainer: Jon <dvbondoy@gmail.com>
-Installed-Size: 13588
+Installed-Size: 13591
 Depends: flickos-branding (>= 1.4), python3, python3-gi, gir1.2-gtk-3.0, libglib2.0-bin, libxkbcommon0, flickos-settings (>= 1.17), flickos-theme (>= 1.0~test1), sfwbar (>= 1.0~beta17+git20260910+flickos10)
 Recommends: waypaper
 Breaks: flick-tiler (<< 1.15), flickos-classroom-view (<< 1.0~test11), flickos-media (<< 1.9), flickos-menu (<< 1.34~), flickos-phone (<< 1.33), flickos-screenshot (<< 1.11), flickos-shortcuts (<< 1.17), flickos-weather (<< 1.4)
 Priority: optional
 Section: misc
-Filename: pool/main/f/flickos-layouts/flickos-layouts_1.92_all.deb
-Size: 9682176
-SHA256: 78729e114de33ed08172efd70118d2c7789482f2f8ad670a63d2fd6c0e628455
-SHA1: 9eb337e5a9b972d1e43430580245acbdf1842679
-MD5sum: b0ffdfea18766163f02588963d6027ff
+Filename: pool/main/f/flickos-layouts/flickos-layouts_1.93_all.deb
+Size: 9683128
+SHA256: b8cf36c176aa8bffb7eedbcefe1be06f6702639b78532d365ea28376334a1bd5
+SHA1: 89d85ee65b14dd0fe2bac68e12091645c459d4af
+MD5sum: acb68483866acaaf0481c6b78ad4c930
 Description: FlickOS desktop layouts and styles, and the flickos-layout tool
  Desktop layouts for the FlickOS labwc session: Redmond (one bottom panel),
  Cupertino (top bar and an auto-hiding dock) and Traditional (top panel and
@@ -755,19 +755,19 @@ Description: media controls and a sound spectrum for the FlickOS panel
  runs while off.
 
 Package: flickos-menu
-Version: 1.36
+Version: 1.36.2
 Architecture: all
 Maintainer: Jon <dvbondoy@gmail.com>
-Installed-Size: 384
+Installed-Size: 385
 Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-gtklayershell-0.1, eject, fd-find, labwc, procps, wl-clipboard
-Breaks: flickos-phone (<< 1.17)
+Breaks: flickos-layouts (<< 1.93), flickos-phone (<< 1.17)
 Priority: optional
 Section: x11
-Filename: pool/main/f/flickos-menu/flickos-menu_1.36_all.deb
-Size: 88468
-SHA256: 62d5bbfa919ace6dee7724ea796d11ba10c40d6f84cf0a664d975c3df9e1c799
-SHA1: dd5a082fa333d70e4b7331030a243aabfe967068
-MD5sum: 9aaef898f20421463cbb770c633bcb8a
+Filename: pool/main/f/flickos-menu/flickos-menu_1.36.2_all.deb
+Size: 88732
+SHA256: b3d35d2b256cd358febc76b4af0209d132b6d4404452ae081563c42583bf2dbf
+SHA1: 3f7c777c9d080aec41451d5c63afc774cf5c9cee
+MD5sum: a4604f513c9ccf03a21e1822b6a7e7a5
 Description: start menu and Quick Settings for the FlickOS labwc session
  A two-column start menu for the panel's apps button: pinned apps, all apps
  by category, search, the user's folders, Settings, and lock, log out,
@@ -1312,7 +1312,7 @@ Description: Fast and neat VNC server library (shared library)
  This package provides shared libraries.
 
 Package: sfwbar
-Version: 1.0~beta17+git20260910+flickos13
+Version: 1.0~beta17+git20260910+flickos14
 Architecture: amd64
 Maintainer: Jon <dvbondoy@gmail.com>
 Installed-Size: 1534
@@ -1321,11 +1321,11 @@ Suggests: python3
 Homepage: https://github.com/LBCrion/sfwbar
 Priority: optional
 Section: x11
-Filename: pool/main/s/sfwbar/sfwbar_1.0~beta17+git20260910+flickos13_amd64.deb
-Size: 331004
-SHA256: 43d118e973a6040fa8a44b094fc28e14bb3afea1739d5ec693658b005a9cf121
-SHA1: 6f8a968cef9394b3db1ba98a99a1f98ed4f176c0
-MD5sum: a78a749d49b16459c2c80e554d75b5b3
+Filename: pool/main/s/sfwbar/sfwbar_1.0~beta17+git20260910+flickos14_amd64.deb
+Size: 331268
+SHA256: fb565c8ad400193e0d5c7d8f51c1d85ff89650017f1dc8d9f3f8b690fbe3c419
+SHA1: f60b94998431f627a2be97a529e23fa1e403f650
+MD5sum: a366aca8365ddcf3c5f6c2d74322ddec
 Description: taskbar, dock and panel for Wayland stacking compositors
  SFWBar is a GTK 3 layer-shell panel for Wayland compositors with a
  stacking layout, such as labwc. It has a taskbar with pinned apps and
